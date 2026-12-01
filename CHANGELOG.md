@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## future
+## v0.2.2
 ### New features
 - New function `sanitize` that is robust and easy to use.
 - New variants for all functions that append existing string.
