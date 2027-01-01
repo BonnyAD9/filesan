@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## v0.2.3
+- Update dependencies.
+
 ## v0.2.2
 ### New features
 - New function `sanitize` that is robust and easy to use.
