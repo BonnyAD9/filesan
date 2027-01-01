@@ -4,11 +4,10 @@ version = "0.2.2"
 edition = "2024"
 license = "GPL-3.0"
 description = "Uniquely escape disallowed filenames."
-homepage = "https://github.com/BonnyAD9/filesan"
 repository = "https://github.com/BonnyAD9/filesan"
 readme = "README.md"
 keywords = ["sanitize-filename", "filename", "sanitize"]
 categories = ["encoding", "filesystem"]
 
 [dependencies]
-bitflags = "2.13.2"
+bitflags = "2.13.4"
